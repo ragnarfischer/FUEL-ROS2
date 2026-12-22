@@ -9,8 +9,8 @@
 #include <message_filters/sync_policies/approximate_time.h>
 #include <geometry_msgs/PoseStamped.h>
 #include <geometry_msgs/TransformStamped.h>
-#include <image_transport/image_transport.h>
-#include <cv_bridge/cv_bridge.h>
+#include <image_transport/image_transport.hpp>
+#include <cv_bridge/cv_bridge.hpp>
 
 #include <dynamic_reconfigure/server.h>
 #include <cloud_banchmark/cloud_banchmarkConfig.h>

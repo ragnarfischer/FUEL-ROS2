@@ -9,7 +9,7 @@
 #include <message_filters/sync_policies/approximate_time.h>
 #include <geometry_msgs/PoseStamped.h>
 #include <geometry_msgs/TransformStamped.h>
-#include <image_transport/image_transport.h>
+#include <image_transport/image_transport.hpp>
 #include <dynamic_reconfigure/server.h>
 #include <nav_msgs/Odometry.h>
 #include <nav_msgs/Path.h>
@@ -34,7 +34,7 @@
 #include "opencv2/highgui/highgui.hpp"
 #include <opencv2/opencv.hpp>
 #include <opencv2/core/eigen.hpp>
-#include <cv_bridge/cv_bridge.h>
+#include <cv_bridge/cv_bridge.hpp>
 
 //#include <cloud_banchmark/cloud_banchmarkConfig.h>
 #include "depth_render.cuh"
